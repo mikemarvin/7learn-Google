@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Search Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    <style>
+        span{
+            color: #9aa0a6!important;
+        }
+        body{
+            background: #1f1f1f;
+            height: 96vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-content: center;
+            padding: 0;
+            margin: 20px;
+        }
+        i,span,a{
+            color: #fff;
+        }
+        footer{
+            background: #171717;
+        }
+        nav{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-direction: row;
+            float: right;
+        }
+        nav a{
+            font-size: 13px;
+            text-decoration-line: none;
+            display: inline-block;
+            font-family: arial, sans-serif;
+            margin-left: 8px;
+        }
+        nav a:hover{
+            text-decoration-line: underline;
+        }
+        nav span{
+            padding: 8px;
+            transition: ease-in-out 280ms;
+            border-radius: 100px;
+        }
+        nav span:hover{
+            background: #484848;
+            cursor: pointer;
+        }
+        nav button{
+            border-radius: 100px;
+            background: #c2e7ff;
+            color: #001d35;
+            font-size: 14px;
+            font-weight: 500;
+            min-height: 40px;
+            text-align: center;
+            text-decoration: none;
+            white-space: normal;
+            line-height: 18px;
+            min-width: 85px;
+            padding: 10px 12px;
+            border: none;
+            cursor: pointer;
+            transition: ease-in-out 230ms;
+        }
+        nav button:hover{
+            background: #90c4e8;
+            color: #002842;
+        }
+        #main{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+            margin-top: -60px;
+        }
+        #searchbox{
+            display: flex;
+            flex-direction: row;
+            align-content: center;
+            align-items: center;
+            justify-content: space-between;
+            padding:0 16px;
+            max-width: 580px;
+            min-width: 560px;
+            min-height: 50px;
+            background: #4d5156;
+            border: 1px solid transparent;
+            box-shadow: none;
+            border-radius: 100px;
+            flex-wrap: nowrap;
+            margin: 0 auto;
+        }
+        @media (max-width: 640px) {
+            #searchbox{
+                padding:0 16px;
+                max-width: 420px;
+                min-width: 380px;
+            }
+        }
+        #searchbox:hover{
+            background: #60656a;
+        }
+        #searchbox span{
+            padding: 16px 8px;
+            cursor: pointer;
+        }
+        #searchinput{
+            border: none;
+            background: none;
+            padding-top: 12px;
+            padding-bottom: 12px;
+            width: 100%!important;
+
+        }
+        #randomlinks button{
+            background-color: #303134;
+            border: 1px solid #303134;
+            border-radius: 10px;
+            color: #e8eaed;
+            font-size: 14px;
+            margin: 11px 4px;
+            padding: 0 18px;
+            height: 40px;
+            min-width: 54px;
+            text-align: center;
+            cursor: pointer;
+            transition: ease-in-out 230ms;
+        }
+        #randomlinks button:hover{
+            background-color: #3b3b42;
+            border: 1px solid #48484c;
+            border-radius: 8px;
+        }
+        footer{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            padding: 24px 10px;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: -20px;
+        }
+        footer a {
+            padding: 18px;
+            text-decoration-line: none;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+            border-radius: 100px;
+        }
+        footer a:hover{
+            background: #252525;
+        }
+    </style>
+
+    <header>
+        <nav>
+            <a href="https://mail.google.com/mail/&ogbl">Gmail</a>
+            <a href="https://www.google.com/imghp?hl=en&ogbl">Images</a>
+            <span class="material-symbols-outlined">apps</span>
+            <button>Sign in</button>
+        </nav>
+    </header>
+
+
+        <div id="main">
+
+            <svg class="lnXdpd" aria-label="Google" height="92" role="img" viewBox="0 0 272 92" width="272" xmlns="http://www.w3.org/2000/svg"><path d="M115.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18C71.25 34.32 81.24 25 93.5 25s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44S80.99 39.2 80.99 47.18c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44zm57.74 0c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18c0-12.85 9.99-22.18 22.25-22.18s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44s-12.51 5.46-12.51 13.44c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44zm55.74-20.84v39.82c0 16.38-9.66 23.07-21.08 23.07-10.75 0-17.22-7.19-19.66-13.07l8.48-3.53c1.51 3.61 5.21 7.87 11.17 7.87 7.31 0 11.84-4.51 11.84-13v-3.19h-.34c-2.18 2.69-6.38 5.04-11.68 5.04-11.09 0-21.25-9.66-21.25-22.09 0-12.52 10.16-22.26 21.25-22.26 5.29 0 9.49 2.35 11.68 4.96h.34v-3.61h9.25zm-8.56 20.92c0-7.81-5.21-13.52-11.84-13.52-6.72 0-12.35 5.71-12.35 13.52 0 7.73 5.63 13.36 12.35 13.36 6.63 0 11.84-5.63 11.84-13.36zM225 3v65h-9.5V3h9.5zm37.02 51.48l7.56 5.04c-2.44 3.61-8.32 9.83-18.48 9.83-12.6 0-22.01-9.74-22.01-22.18 0-13.19 9.49-22.18 20.92-22.18 11.51 0 17.14 9.16 18.98 14.11l1.01 2.52-29.65 12.28c2.27 4.45 5.8 6.72 10.75 6.72 4.96 0 8.4-2.44 10.92-6.14zm-23.27-7.98l19.82-8.23c-1.09-2.77-4.37-4.7-8.23-4.7-4.95 0-11.84 4.37-11.59 12.93zM35.29 41.41V32H67c.31 1.64.47 3.58.47 5.68 0 7.06-1.93 15.79-8.15 22.01-6.05 6.3-13.78 9.66-24.02 9.66C16.32 69.35.36 53.89.36 34.91.36 15.93 16.32.47 35.3.47c10.5 0 17.98 4.12 23.6 9.49l-6.64 6.64c-4.03-3.78-9.49-6.72-16.97-6.72-13.86 0-24.7 11.17-24.7 25.03 0 13.86 10.84 25.03 24.7 25.03 8.99 0 14.11-3.61 17.39-6.89 2.66-2.66 4.41-6.46 5.1-11.65l-22.49.01z" fill="#FFF"></path></svg>
+
+            <div id="searchbox">
+                <div class="lefts">
+                    <span class="material-symbols-outlined">search</span>
+                </div>
+                <form action="" method="post">
+                    <input type="search" id="searchinput">
+                </form>
+                <div class="rights">
+                    <span class="material-symbols-outlined">mic</span>
+                    <span class="material-symbols-outlined">image_search</span>
+                </div>
+            </div>
+
+            <div id="randomlinks">
+                <button>Google Search</button>
+                <button>I'm Feeling Lucky</button>
+            </div>
+        </div>
+
+
+    <footer>
+        <div id="leftfooter">
+            <a href="#">About</a>
+            <a href="#">Advertise</a>
+            <a href="#">Business</a>
+            <a href="#">How Search Works</a>
+        </div>
+        <div id="rightfooter">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Settings</a>
+        </div>
+    </footer>
+</body>
+</html>
